@@ -45,7 +45,7 @@ These features are implemented in `android/` and registered through `buildozer.s
 
 ## Run on desktop
 
-Use Python 3.10 or later. From the project directory:
+Use Python 3.10 or new. From the project directory:
 
 ```bash
 python3 -m venv .venv
