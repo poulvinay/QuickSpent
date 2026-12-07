@@ -37,6 +37,7 @@ These Android features use the Java integration and resources under `android/`, 
 Use Python 3.10+ with Kivy and KivyMD:
 
 ```bash
+python3 --version
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
